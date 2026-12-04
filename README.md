@@ -1,46 +1,31 @@
 # Hostel Mess and Billing Management System
 
-## GUVI – Galgotias Project Board (3rd Semester)
+A small Java Swing desktop application for recording hostel students, marking meals, and calculating meal bills.
 
-## Overview
-The Hostel Mess and Billing Management System is a Java-based application designed to automate hostel mess operations such as meal attendance, billing, and payment tracking. The system reduces manual work, improves accuracy, and provides transparency between students and hostel administration.
+## Features
 
----
+- Add students with unique IDs
+- Record meals for known students
+- Calculate bills from meals recorded
+- Show a clear error for empty input, duplicate IDs, and unknown students
+- Configure a per-meal rate in `BillingSystem` (defaults to 50)
 
-## Objectives
-- Automate meal attendance tracking
-- Generate monthly bills based on meal consumption
-- Reduce manual errors in billing
-- Provide an easy-to-use interface for students and administrators
+## Requirements
 
----
+- Java 8 or later
 
-## Core Features
+## Run
 
-### Student Module
-- Student Login
-- Meal Attendance (Breakfast/Lunch/Dinner)
-- View Monthly Bill
-- View Payment Status
+Compile the source files:
 
-### Admin Module
-- Admin Login (Role-based access)
-- Manage Meal Prices
-- View Student Attendance
-- Auto Generate Monthly Bills
-- Update Payment Status
-- Generate Monthly Reports
+```sh
+javac src/*.java
+```
 
----
+Launch the application:
 
-## Technologies Used
-- Java
-- Java Swing (GUI)
-- MySQL Database
-- JDBC
-- Eclipse / IntelliJ IDEA
+```sh
+java -cp src Main
+```
 
----
-
-## Project Structure
-
+Meal counts are held in memory and reset when the application closes. This version does not connect to MySQL or persist records.
